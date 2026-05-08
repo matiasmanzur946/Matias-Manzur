@@ -1,0 +1,6 @@
+{
+  "name": "Surcagro",
+  "description": "App offline-first para control de calidad y supervisión de labores agrícolas (caña de azúcar) en Los Cevilares.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
